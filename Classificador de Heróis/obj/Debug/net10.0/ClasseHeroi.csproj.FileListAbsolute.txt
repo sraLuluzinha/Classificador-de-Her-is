@@ -1,0 +1,14 @@
+C:\Users\Seu Computador\Documents\ClasseHeroi\obj\Debug\net10.0\ClasseHeroi.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Seu Computador\Documents\ClasseHeroi\obj\Debug\net10.0\ClasseHeroi.AssemblyInfoInputs.cache
+C:\Users\Seu Computador\Documents\ClasseHeroi\obj\Debug\net10.0\ClasseHeroi.AssemblyInfo.cs
+C:\Users\Seu Computador\Documents\ClasseHeroi\obj\Debug\net10.0\ClasseHeroi.csproj.CoreCompileInputs.cache
+C:\Users\Seu Computador\Documents\ClasseHeroi\bin\Debug\net10.0\ClasseHeroi.exe
+C:\Users\Seu Computador\Documents\ClasseHeroi\bin\Debug\net10.0\ClasseHeroi.deps.json
+C:\Users\Seu Computador\Documents\ClasseHeroi\bin\Debug\net10.0\ClasseHeroi.runtimeconfig.json
+C:\Users\Seu Computador\Documents\ClasseHeroi\bin\Debug\net10.0\ClasseHeroi.dll
+C:\Users\Seu Computador\Documents\ClasseHeroi\bin\Debug\net10.0\ClasseHeroi.pdb
+C:\Users\Seu Computador\Documents\ClasseHeroi\obj\Debug\net10.0\ClasseHeroi.dll
+C:\Users\Seu Computador\Documents\ClasseHeroi\obj\Debug\net10.0\refint\ClasseHeroi.dll
+C:\Users\Seu Computador\Documents\ClasseHeroi\obj\Debug\net10.0\ClasseHeroi.pdb
+C:\Users\Seu Computador\Documents\ClasseHeroi\obj\Debug\net10.0\ClasseHeroi.genruntimeconfig.cache
+C:\Users\Seu Computador\Documents\ClasseHeroi\obj\Debug\net10.0\ref\ClasseHeroi.dll
